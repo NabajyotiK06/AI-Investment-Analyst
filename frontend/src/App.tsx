@@ -30,7 +30,7 @@ export default function App() {
     }, 4000);
 
     try {
-      const res = await fetch("http://localhost:5000/api/research", {
+      const res = await fetch("/api/research", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ companyName: query })
