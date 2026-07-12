@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { Search, Activity, BrainCircuit, CheckCircle2, ChevronRight } from "lucide-react";
+import { Search, Activity, BrainCircuit, CheckCircle2 } from "lucide-react";
 import "./index.css";
 
 export default function App() {
